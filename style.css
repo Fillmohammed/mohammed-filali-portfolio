@@ -282,3 +282,7 @@
   .hero-top{padding-top:56px}
   .hero .ctas{margin-bottom:56px}
 }
+.hero .grid{grid-template-columns:1fr}
+.hero .grid > div{max-width:860px}
+.hero .ctas{margin-bottom:84px}
+.hero:before{width:1100px;height:1100px;right:-300px;top:-420px;background:radial-gradient(closest-side,rgba(200,32,44,.30),rgba(200,32,44,.12) 55%,rgba(200,32,44,0))}
