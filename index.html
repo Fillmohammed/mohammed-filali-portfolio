@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Filali · Results</title>
+<meta name="description" content="Full-stack marketer and creative strategist. YouTube ads and email that brought in $4.6M in tracked revenue for a high-ticket offer sold on the phone.">
+<meta property="og:title" content="Mohammed Filali · Results">
+<meta property="og:description" content="$4.6M in tracked revenue from about $535K in ad spend. 4,306 calls booked. 1,023 sales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F5F1EA; --paper:#FFFDF9; --ink:#151413; --muted:#6B655D; --line:#E2DBD0;
+    --red:#9B1C1C; --red-soft:#F3E3DF; --dark:#141312;
+    --serif:"Instrument Serif", Georgia, serif;
+    --sans:"Inter", system-ui, -apple-system, sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  .label{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(245,241,234,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  nav .name{font-weight:600;letter-spacing:-.01em;text-decoration:none}
+  nav .links{display:flex;gap:26px;align-items:center;font-size:14px}
+  nav .links a{text-decoration:none;color:var(--muted)}
+  nav .links a:hover{color:var(--ink)}
+  .btn{display:inline-block;background:var(--ink);color:#fff !important;text-decoration:none;padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;transition:background .2s}
+  .btn:hover{background:var(--red)}
+  .btn.ghost{background:transparent;color:var(--ink) !important;border:1px solid var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:#fff !important}
+
+  /* hero */
+  .hero{padding:96px 0 64px}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,7.4vw,96px);line-height:.98;letter-spacing:-.02em;margin:22px 0 30px;max-width:13ch}
+  .hero h1 em{color:var(--red)}
+  .hero p.lede{font-size:20px;max-width:620px;color:#3A3631}
+  .hero .ctas{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+
+  /* stat band */
+  .band{background:var(--dark);color:#fff}
+  .band .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+  .stat{padding:38px 22px 34px;border-right:1px solid #2C2A27}
+  .stat:last-child{border-right:0}
+  .stat .n{font-family:var(--serif);white-space:nowrap;font-size:clamp(36px,4.2vw,56px);line-height:1;letter-spacing:-.02em}
+  .stat .n.red{color:#E0716B}
+  .stat .t{font-size:13px;color:#A9A39A;margin-top:10px;line-height:1.4}
+
+  /* sections */
+  section{padding:110px 0 30px}
+  .head{display:grid;grid-template-columns:200px 1fr;gap:40px;margin-bottom:56px}
+  .head h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.8vw,62px);line-height:1.02;letter-spacing:-.015em}
+  .head .meta{font-size:14px;color:var(--muted);margin-top:16px}
+  .head .meta a{color:var(--muted)}
+  .intro{font-size:19px;max-width:700px;margin-top:22px;color:#3A3631}
+
+  /* headline result */
+  .big-result{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:44px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;margin-bottom:28px}
+  .big-result .n{font-family:var(--serif);font-size:clamp(54px,7vw,92px);line-height:.95;letter-spacing:-.02em}
+  .big-result .n span{color:var(--red)}
+  .big-result p{color:#3A3631}
+
+  /* sub blocks */
+  .block{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:56px 0;border-top:1px solid var(--line)}
+  .block h3{font-size:15px;font-weight:600;letter-spacing:-.005em}
+  .block h3 small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:6px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:30px}
+  .kpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+  .kpi .n{font-family:var(--serif);white-space:nowrap;font-size:38px;line-height:1;letter-spacing:-.01em}
+  .kpi .t{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.4}
+  .bullets{list-style:none;display:grid;gap:14px;margin-bottom:34px;max-width:720px}
+  .bullets li{padding-left:22px;position:relative}
+  .bullets li:before{content:"";position:absolute;left:0;top:.72em;width:9px;height:2px;background:var(--red)}
+  .bullets b{font-weight:600}
+
+  figure{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:18px}
+  figure a{display:block;border-radius:8px;overflow:hidden;cursor:zoom-in}
+  figure img{width:100%;transition:transform .4s}
+  figure a:hover img{transform:scale(1.015)}
+  figcaption{font-size:13.5px;color:var(--muted);padding:12px 6px 4px;line-height:1.5}
+  figcaption b{color:var(--ink);font-weight:600}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+
+  /* views */
+  .views{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+  .view{border-top:2px solid var(--ink);padding-top:14px}
+  .view .n{font-family:var(--serif);font-size:44px;line-height:1}
+  .view .t{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
+
+  /* email teardowns */
+  .emails{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:30px}
+  .email{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+  .email .subj{font-family:var(--serif);font-size:27px;line-height:1.1;margin:10px 0 14px}
+  .email .stats{font-family:var(--mono);font-size:12px;color:var(--red);line-height:1.7;margin-bottom:14px}
+  .email p{font-size:15px;color:#3A3631}
+  .scroll{height:340px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin-top:18px;background:#fff}
+  .scroll img{width:100%}
+
+  /* other clients */
+  .clients{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .client{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:34px;display:flex;flex-direction:column}
+  .client h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;margin:12px 0 6px}
+  .client .who{font-size:14px;color:var(--muted);margin-bottom:22px}
+  .client .who a{color:var(--muted)}
+  .client .result{background:var(--red-soft);border-radius:10px;padding:16px 18px;margin-bottom:20px;font-weight:600;font-size:16px;line-height:1.45}
+  .client ul{list-style:none;display:grid;gap:12px;font-size:15.5px;color:#3A3631}
+  .client li{padding-left:20px;position:relative}
+  .client li:before{content:"";position:absolute;left:0;top:.72em;width:8px;height:2px;background:var(--red)}
+  .note{font-size:14px;color:var(--muted);margin-top:22px;max-width:680px}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:34px}
+  .card h3{font-size:15px;font-weight:600;margin-bottom:18px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 14px;font-size:14px}
+
+  /* contact */
+  .contact{background:var(--dark);color:#fff;margin-top:110px;padding:110px 0 60px}
+  .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6.4vw,84px);line-height:1;letter-spacing:-.02em;max-width:14ch;margin:20px 0 26px}
+  .contact h2 em{color:#E0716B}
+  .contact p{color:#BDB6AC;max-width:560px;font-size:18px}
+  .contact .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+  .contact .btn{background:#fff;color:var(--ink) !important}
+  .contact .btn:hover{background:#E0716B;color:#fff !important}
+  .contact .btn.ghost{background:transparent;color:#fff !important;border-color:#55504A}
+  .contact .btn.ghost:hover{border-color:#fff;background:transparent}
+  .contact .label{color:#E0716B}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid #2C2A27;margin-top:90px;padding-top:26px;font-size:14px;color:#8D867C}
+  .foot a{color:#8D867C;text-decoration:none;margin-left:18px}
+  .foot a:hover{color:#fff}
+
+  @media (max-width:900px){
+    nav .links a:not(.btn){display:none}
+    .band .wrap{grid-template-columns:repeat(2,1fr)}
+    .stat{border-bottom:1px solid #2C2A27}
+    .stat:nth-child(2n){border-right:0}
+    .stat:last-child{grid-column:1/-1}
+    .head,.block{grid-template-columns:1fr;gap:16px}
+    .big-result{grid-template-columns:1fr;padding:30px}
+    .two,.clients,.skills,.emails{grid-template-columns:1fr}
+    .views{grid-template-columns:repeat(2,1fr)}
+    section{padding-top:80px}
+    .hero{padding-top:64px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">Mohammed Filali</a>
+    <div class="links">
+      <a href="#property">Main case study</a>
+      <a href="#clients">Other clients</a>
+      <a class="btn" href="mailto:mohammed@filalisystems.com">Email me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="label">Full-Stack Marketer &amp; Creative Strategist</div>
+    <h1>I fill high-ticket sales calendars with <em>cold-traffic ads</em> and email.</h1>
+    <p class="lede">I wrote the YouTube ads and ran the email list at propertyconsulting.io. Together they brought in $4.6M in tracked revenue from about $535K in ad spend, for a high-ticket offer sold on the phone.</p>
+    <div class="ctas">
+      <a class="btn" href="#property">See the numbers</a>
+      <a class="btn ghost" href="mailto:mohammed@filalisystems.com">mohammed@filalisystems.com</a>
+    </div>
+  </div>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <div class="stat"><div class="n red">$4.6M</div><div class="t">tracked revenue</div></div>
+    <div class="stat"><div class="n">$535K</div><div class="t">ad spend behind it</div></div>
+    <div class="stat"><div class="n">4,306</div><div class="t">calls booked</div></div>
+    <div class="stat"><div class="n">1,023</div><div class="t">sales closed on the phone</div></div>
+    <div class="stat"><div class="n">40–60%</div><div class="t">of monthly revenue from my emails</div></div>
+  </div>
+</div>
+
+<!-- CASE 01 -->
+<section id="property">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="label">Case study 01</div>
+        <div class="meta">2022–2026 · Main copywriter<br><a href="https://propertyconsulting.io/" target="_blank" rel="noopener">propertyconsulting.io</a></div>
+      </div>
+      <div>
+        <h2>4 years. One high-ticket funnel. $4.6M tracked back to my ads and emails.</h2>
+        <p class="intro">A UK property consulting business selling a high-ticket offer on the phone. I wrote the YouTube ads that filled the funnel and ran the email list that turned leads into booked calls.</p>
+      </div>
+    </div>
+
+    <div class="big-result">
+      <div class="n">£10K <span>→</span> £100K<br>a month</div>
+      <p>That's where the offer went in about 60 days once the ads and the emails were working together. Every sale below is tracked in Hyros back to the ad or email that brought it in.</p>
+    </div>
+
+    <div class="two">
+      <figure>
+        <a href="img/hyros-dashboard.jpg" target="_blank"><img src="img/hyros-dashboard.jpg" alt="Hyros attribution dashboard" loading="lazy"></a>
+        <figcaption><b>Hyros dashboard.</b> £3,768,812 in tracked revenue (about $4.6M), 1,023 sales, 4,306 calls, 54,512 leads.</figcaption>
+      </figure>
+      <figure>
+        <a href="img/hyros-sales.jpg" target="_blank"><img src="img/hyros-sales.jpg" alt="Hyros sales feed" loading="lazy"></a>
+        <figcaption><b>The sale level.</b> Individual sales of £15,000, £7,800, £5,300 and £3,900, attributed to the cold video ads and the email follow-ups. Names blurred.</figcaption>
+      </figure>
+    </div>
+
+    <!-- ADS -->
+    <div class="block">
+      <h3>The ads<small>YouTube, cold traffic</small></h3>
+      <div>
+        <div class="kpis">
+          <div class="kpi"><div class="n">7 figures</div><div class="t">in sales from cold traffic</div></div>
+          <div class="kpi"><div class="n">15M+</div><div class="t">views across the ads I scripted</div></div>
+          <div class="kpi"><div class="n">~10</div><div class="t">booked calls a day from the ads</div></div>
+        </div>
+        <div class="views">
+          <div class="view"><div class="n">5.86M</div><div class="t">views · How To Start &amp; Even Scale Your Property Portfolio Without Paying Taxes Legitimately</div></div>
+          <div class="view"><div class="n">4.27M</div><div class="t">views · How To Start A Property Portfolio Without The BS Tactics &amp; Misleading Advice</div></div>
+          <div class="view"><div class="n">1.97M</div><div class="t">views · How To Start A Property Portfolio</div></div>
+          <div class="view"><div class="n">511K</div><div class="t">views · Build A Property Portfolio &amp; Earn Passive Income Every Month</div></div>
+        </div>
+        <figure>
+          <a href="img/video-report.jpg" target="_blank"><img src="img/video-report.jpg" alt="YouTube video ad performance report" loading="lazy"></a>
+          <figcaption><b>Video ad report, 1 Jan to 19 Feb 2025.</b> The top ad alone did 4,342,856 impressions and 826,587 views in those 7 weeks.</figcaption>
+        </figure>
+        <figure>
+          <a href="img/hyros-10450.jpg" target="_blank"><img src="img/hyros-10450.jpg" alt="£10,450 sale traced to a cold video ad" loading="lazy"></a>
+          <figcaption><b>£10,450 from one viewer.</b> A September 2025 sale traced in Hyros to one of my cold video ads.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="block">
+      <h3>The email<small>54K+ leads, managed end to end</small></h3>
+      <div>
+        <div class="kpis">
+          <div class="kpi"><div class="n">40–60%</div><div class="t">of the revenue every month came from my emails</div></div>
+          <div class="kpi"><div class="n">3–5</div><div class="t">booked calls a day from emails alone</div></div>
+          <div class="kpi"><div class="n">+20%</div><div class="t">booking rate from my clicked-but-didn't-book flow</div></div>
+          <div class="kpi"><div class="n">20–40%+</div><div class="t">open rates on the list</div></div>
+        </div>
+        <ul class="bullets">
+          <li><b>Welcome series.</b> 25,259 contacts went through it and it sent 160,843 emails at a 37.17% open rate and 2.98% click rate.</li>
+          <li><b>Automations around the call.</b> Leads moved from opt-in to a booked call on autopilot. The leads who clicked to book and never did got their own flow, and that flow lifted the booking rate by 20%.</li>
+          <li><b>Segmentation and list cleaning.</b> Tagging kept engaged subscribers apart from dead weight, so the domain kept its reputation.</li>
+        </ul>
+        <div class="two">
+          <figure>
+            <a href="img/welcome-flow.jpg" target="_blank"><img src="img/welcome-flow.jpg" alt="Welcome series automation in ActiveCampaign" loading="lazy"></a>
+            <figcaption><b>The live welcome flow in ActiveCampaign.</b> First email: 30,933 sends, 42.4% open, 6.5% click.</figcaption>
+          </figure>
+          <figure>
+            <a href="img/broadcast-report.jpg" target="_blank"><img src="img/broadcast-report.jpg" alt="ActiveCampaign broadcast performance report" loading="lazy"></a>
+            <figcaption><b>Broadcast report.</b> Every email I wrote for the list, with its open and click rate.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEARDOWNS -->
+    <div class="block">
+      <h3>3 emails, 3 results<small>Real screenshots, sender blurred</small></h3>
+      <div>
+        <div class="emails">
+          <div class="email">
+            <div class="label">Broadcast</div>
+            <div class="subj">“Your spot confirmation”</div>
+            <div class="stats">14,088 on the list<br>42.6% open<br>11 booked sales calls in 24 hours</div>
+            <p>The reader thinks they signed up for something and opens to check. Inside, one question about having £50K+ liquid sorts the buyers from the browsers, so the sales team's calendar only fills with people who can pay.</p>
+            <div class="scroll"><img src="img/email-spot.jpg" alt="Your spot confirmation email" loading="lazy"></div>
+          </div>
+          <div class="email">
+            <div class="label">Welcome series</div>
+            <div class="subj">“My dad's £1,000,000 pension led me to this...”</div>
+            <div class="stats">33.3% open<br>60+ clicks per send<br>Now permanent in the welcome series</div>
+            <p>A long story email. The exact £1,000,000 makes people open where “my dad's pension” wouldn't. The dad's loss turns into the reader's wake-up call, and the CTA only asks them to check if a time suits them.</p>
+            <div class="scroll"><img src="img/email-pension.jpg" alt="My dad's pension email" loading="lazy"></div>
+          </div>
+          <div class="email">
+            <div class="label">Post-booking</div>
+            <div class="subj">“[IMMEDIATE Action Required]”</div>
+            <div class="stats">Sent after a call is booked<br>49.0% open<br>40.0% click</div>
+            <p>The subject line reads like a system notification. Inside there's one job: fill in a 30-second pre-call form. It's the email that does the most to get booked leads to actually show up to the call.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DELIVERABILITY -->
+    <div class="block">
+      <h3>Deliverability<small>Google Postmaster Tools</small></h3>
+      <div>
+        <p class="intro" style="margin:0 0 26px">The best email does nothing in the spam folder. Across 160,000+ sends the domain held Google's top “High” reputation, every day for 120 days straight in this chart.</p>
+        <figure>
+          <a href="img/postmaster.jpg" target="_blank"><img src="img/postmaster.jpg" alt="Google Postmaster domain reputation chart" loading="lazy"></a>
+          <figcaption><b>Domain reputation: High.</b> Google's top rating, held across the whole period.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER CLIENTS -->
+<section id="clients">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="label">Case studies 02–05</div></div>
+      <div>
+        <h2>Coaches and brands who trusted me with their list.</h2>
+      </div>
+    </div>
+
+    <div class="clients">
+      <div class="client">
+        <div class="label">02 · Sales page + emails</div>
+        <h3>Dan Lok · Kajabi affiliate launch</h3>
+        <div class="who">Selling Kajabi to Dan's audience of coaches and course creators · <a href="https://danlok.com/" target="_blank" rel="noopener">danlok.com</a></div>
+        <div class="result">The sales page I wrote stayed the control for a full year.</div>
+        <ul>
+          <li>Wrote the affiliate sales page, stacking $5,995 in bonuses on a 30-day free trial.</li>
+          <li>Wrote the 7-email follow-up that moved masterclass registrants to watch the replay and start their trial through Dan's link.</li>
+        </ul>
+      </div>
+
+      <div class="client">
+        <div class="label">03 · Email sequences</div>
+        <h3>Breakout Trading Revolution</h3>
+        <div class="who">Tomas Nesnidal · <a href="https://breakoutos-com.pages.dev/book.html" target="_blank" rel="noopener">the book</a></div>
+        <div class="result">A 5-email sequence written to beat their existing one in a split test.</div>
+        <ul>
+          <li>Wrote the lead magnet follow-up that moves readers of the free excerpt to buy the full book.</li>
+          <li>Wrote daily story-led emails in Tomas's voice, each one turning a story into a trading lesson.</li>
+        </ul>
+      </div>
+
+      <div class="client">
+        <div class="label">04 · Email campaign</div>
+        <h3>Joey Choy</h3>
+        <div class="who">Singapore stock trading mentor · <a href="https://joeychoy.beehiiv.com/about-joeychoy" target="_blank" rel="noopener">joeychoy.beehiiv.com</a></div>
+        <div class="result">Trusted with his 27K-subscriber list.</div>
+        <ul>
+          <li>Wrote the campaign promoting his free trading workshop, with 100 seats for the whole list.</li>
+        </ul>
+      </div>
+
+      <div class="client">
+        <div class="label">05 · Email campaign</div>
+        <h3>Spy Briefing</h3>
+        <div class="who">Self-defense</div>
+        <div class="result">Every email shipped with 3 subject lines ready to test.</div>
+        <ul>
+          <li>Wrote the emails selling hand-to-hand combat expert Paul Vunak's self-defense program to their list.</li>
+          <li>Wrote the main angle email in 2 versions so they could split-test it.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">I don't have dashboard access on these accounts anymore, so you won't see revenue numbers here. I'd rather show you less than show you a number I can't back up.</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><div class="label">What I do</div></div>
+      <div><h2>Writing copy since 2020.</h2></div>
+    </div>
+    <div class="skills">
+      <div class="card">
+        <h3>Skills</h3>
+        <div class="tags">
+          <span>Email list management</span><span>Welcome sequences</span><span>Daily emails</span>
+          <span>Automations around the call</span><span>Segmentation</span><span>Deliverability</span>
+          <span>YouTube ad scripts</span><span>Sales pages</span><span>Creative strategy</span><span>Research</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <div class="tags">
+          <span>ActiveCampaign</span><span>Mailchimp</span><span>Zapier</span><span>Hyros</span>
+          <span>Motion</span><span>Foreplay</span><span>Parker</span><span>GetHookd</span>
+          <span>BuzzSearch</span><span>Particl</span><span>Storyblocks</span><span>TikTok Symphony</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <div class="label">Next step</div>
+    <h2>Let's put calls like these in <em>your</em> calendar.</h2>
+    <p>Send me your funnel and I'll tell you where I think the calls are leaking.</p>
+    <div class="ctas">
+      <a class="btn" href="mailto:mohammed@filalisystems.com">mohammed@filalisystems.com</a>
+      <a class="btn ghost" href="https://snake-4ybccj.my.canva.site/" target="_blank" rel="noopener">Full portfolio</a>
+      <a class="btn ghost" href="https://docs.google.com/document/d/1lQMadx80MaFf4M2V_znK0VoyhWAErvnJspbo5yZYcLs/edit?usp=sharing" target="_blank" rel="noopener">More of my results</a>
+    </div>
+    <div class="foot">
+      <div>Mohammed Filali · Marrakech, Morocco · +212 622 900 432</div>
+      <div>
+        <a href="https://www.linkedin.com/in/mohammed-filali-67a3301a3/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.facebook.com/simo.simao.549/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
