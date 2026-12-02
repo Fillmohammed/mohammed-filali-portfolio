@@ -265,3 +265,20 @@
     .readout div:nth-child(-n+2){border-top:0}
     .mini{padding:30px 24px}
   }
+.hero-top{position:relative}
+.hero{padding-top:0}
+.hero-top{padding-top:84px}
+.hero-bg{position:absolute;top:0;right:0;bottom:0;width:50%;background:url(img/mohammed-hero.jpg) 40% 30%/cover no-repeat;opacity:.9;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 25%,#000 55%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 25%,#000 55%)}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,10,10,.35) 0%,rgba(13,10,10,.1) 60%,rgba(13,10,10,.3) 100%),linear-gradient(0deg,#0D0A0A 0%,rgba(13,10,10,0) 30%),linear-gradient(180deg,rgba(13,10,10,.5) 0%,rgba(13,10,10,0) 22%)}
+.hero:before{z-index:0}
+.hero .grid{z-index:1}
+.portrait{min-height:520px}
+.chip.c1{left:auto;right:150px;top:auto;bottom:150px}
+.chip.c2{right:-10px;bottom:56px}
+@media (max-width:980px){
+  .hero-bg{width:100%;opacity:.45;-webkit-mask-image:none;mask-image:none}
+  .hero-bg:after{background:linear-gradient(0deg,#0D0A0A 0%,rgba(13,10,10,.55) 60%,rgba(13,10,10,.75) 100%)}
+  .portrait{display:none}
+  .hero-top{padding-top:56px}
+  .hero .ctas{margin-bottom:56px}
+}
