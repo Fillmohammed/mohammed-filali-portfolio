@@ -287,3 +287,5 @@
 .hero .ctas{margin-bottom:84px}
 .hero:before{width:1100px;height:1100px;right:-300px;top:-420px;background:radial-gradient(closest-side,rgba(200,32,44,.30),rgba(200,32,44,.12) 55%,rgba(200,32,44,0))}
 .kpis{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.dl-shot{display:block;background:#fff;border-radius:14px;overflow:hidden;margin-top:4px;max-width:520px}
+.dl-shot img{width:100%}
